@@ -1,0 +1,8 @@
+[
+  "test_diem_danh_gia.py::test_bo_sao_sai",
+  "test_diem_danh_gia.py::test_canh_bao",
+  "test_diem_danh_gia.py::test_du_lieu_lon",
+  "test_diem_danh_gia.py::test_hai_giai_phap_cung_ket_qua",
+  "test_diem_danh_gia.py::test_tai_xe_ngoai_danh_sach_va_rong",
+  "test_diem_danh_gia.py::test_vi_du"
+]
